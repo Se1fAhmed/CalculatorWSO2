@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 https://maven.apache.org/xsd/maven-4.0.0.xsd" xmlns="http://maven.apache.org/POM/4.0.0"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+  <modelVersion>4.0.0</modelVersion>
+  <parent>
+    <groupId>com.example</groupId>
+    <artifactId>CalculatorIntegrationConfigs</artifactId>
+    <version>1.0.0-SNAPSHOT</version>
+  </parent>
+  <groupId>com.example</groupId>
+  <artifactId>CalculatorIntegrationConfigs_module</artifactId>
+  <version>1.0.0-SNAPSHOT</version>
+  <packaging>pom</packaging>
+  <name>CalculatorIntegrationConfigs_module</name>
+  <description>CalculatorIntegrationConfigs_module</description>
+  <modules>
+    <module>proxy-services/CalculatorProxy</module>
+    <module>metadata/CalculatorProxy_proxy_metadata</module>
+    <module>endpoints/CalculatorAPI</module>
+  </modules>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.wso2.maven</groupId>
+        <artifactId>synapse-unit-test-maven-plugin</artifactId>
+        <version>5.2.42</version>
+        <executions>
+          <execution>
+            <id>synapse-unit-test</id>
+            <phase>null</phase>
+          </execution>
+        </executions>
+        <configuration />
+      </plugin>
+    </plugins>
+  </build>
+</project>
